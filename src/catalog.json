@@ -1,0 +1,1157 @@
+[
+  {
+    "number": 5,
+    "price": 299,
+    "description": "Foundational science",
+    "title": "5th Standard",
+    "path": "5th standard",
+    "subjects": [
+      {
+        "name": "Science",
+        "lessons": [
+          {
+            "title": ". Infectious Diseases and how to Prevent",
+            "path": "Science/. Infectious Diseases and how to Prevent .html"
+          },
+          {
+            "title": "Busy at Work our Internal Organs",
+            "path": "Science/Busy at Work - our Internal Organs .html"
+          },
+          {
+            "title": "Clothes our Necessity",
+            "path": "Science/Clothes - our Necessity.html"
+          },
+          {
+            "title": "Communication and Mass Media",
+            "path": "Science/Communication and Mass Media.html"
+          },
+          {
+            "title": "Community Health and Hygiene",
+            "path": "Science/Community Health and Hygiene.html"
+          },
+          {
+            "title": "Constituents of Food",
+            "path": "Science/Constituents of Food.html"
+          },
+          {
+            "title": "Environmental Balance",
+            "path": "Science/Environmental Balance.html"
+          },
+          {
+            "title": "Family Values",
+            "path": "Science/Family Values.html"
+          },
+          {
+            "title": "Food for All",
+            "path": "Science/Food for All.html"
+          },
+          {
+            "title": "Getting to Know India",
+            "path": "Science/Getting to Know India .html"
+          },
+          {
+            "title": "Growth and Personality Development",
+            "path": "Science/Growth and Personality Development .html"
+          },
+          {
+            "title": "Let us Solve our own Problems",
+            "path": "Science/Let us Solve our own Problems.html"
+          },
+          {
+            "title": "Maps our Companions",
+            "path": "Science/Maps - our Companions .html"
+          },
+          {
+            "title": "Methods of Preserving Food",
+            "path": "Science/Methods of Preserving Food.html"
+          },
+          {
+            "title": "Motions of the Earth",
+            "path": "Science/Motions of the Earth.html"
+          },
+          {
+            "title": "Our Earth and Our Solar System",
+            "path": "Science/Our Earth and Our Solar System.html"
+          },
+          {
+            "title": "Our Emotional World",
+            "path": "Science/Our Emotional World.html"
+          },
+          {
+            "title": "Public Facilities and My School",
+            "path": "Science/Public Facilities and My School.html"
+          },
+          {
+            "title": "Rules Are for Everyone",
+            "path": "Science/Rules Are for Everyone.html"
+          },
+          {
+            "title": "Science-2 / . Settled Life and Urban Civilization",
+            "path": "Science/Science-2/. Settled Life and Urban Civilization.html"
+          },
+          {
+            "title": "Science-2 / Beginning of Settled Life",
+            "path": "Science/Science-2/Beginning of Settled Life.html"
+          },
+          {
+            "title": "Science-2 / Evolution",
+            "path": "Science/Science-2/Evolution.html"
+          },
+          {
+            "title": "Science-2 / From Shelters to Village settlements",
+            "path": "Science/Science-2/From Shelters to Village-settlements.html"
+          },
+          {
+            "title": "Science-2 / Historic Period",
+            "path": "Science/Science-2/Historic Period.html"
+          },
+          {
+            "title": "Science-2 / History and the Concept of ‘Time’",
+            "path": "Science/Science-2/History and the Concept of ‘Time’.html"
+          },
+          {
+            "title": "Science-2 / Life on Earth",
+            "path": "Science/Science-2/Life on Earth.html"
+          },
+          {
+            "title": "Science-2 / What is History",
+            "path": "Science/Science-2/What is History.html"
+          },
+          {
+            "title": "Substances, Objects and Energy",
+            "path": "Science/Substances, Objects and Energy.html"
+          },
+          {
+            "title": "The Earth and its Living World",
+            "path": "Science/The Earth and its Living World .html"
+          },
+          {
+            "title": "Transport",
+            "path": "Science/Transport.html"
+          },
+          {
+            "title": "Water",
+            "path": "Science/Water.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "price": 399,
+    "description": "General science",
+    "title": "6th Standard",
+    "path": "6th standard",
+    "subjects": [
+      {
+        "name": "Civics",
+        "lessons": [
+          {
+            "title": "District Administration",
+            "path": "Civics/District Administration.html"
+          },
+          {
+            "title": "Diversity in Society",
+            "path": "Civics/Diversity in Society.html"
+          },
+          {
+            "title": "Our Life in Society",
+            "path": "Civics/Our Life in Society.html"
+          },
+          {
+            "title": "Rural Local Government Bodies",
+            "path": "Civics/Rural Local Government Bodies.html"
+          },
+          {
+            "title": "Urban Local Government Bodies",
+            "path": "Civics/Urban Local Government Bodies.html"
+          }
+        ]
+      },
+      {
+        "name": "General science",
+        "lessons": [
+          {
+            "title": ". Sound",
+            "path": "General science/. Sound .html"
+          },
+          {
+            "title": "Disaster Management",
+            "path": "General science/Disaster Management.html"
+          },
+          {
+            "title": "Diversity in Living Things and their Classification",
+            "path": "General science/Diversity in Living Things and their Classification.html"
+          },
+          {
+            "title": "Force and Types of Forc",
+            "path": "General science/Force and Types of Forc.html"
+          },
+          {
+            "title": "Light and the Formation of Shadows",
+            "path": "General science/Light and the Formation of Shadows .html"
+          },
+          {
+            "title": "Motion and Types of Motion",
+            "path": "General science/Motion and Types of Motion .html"
+          },
+          {
+            "title": "Natural Resources – Air, Water and Land",
+            "path": "General science/Natural Resources – Air, Water and Land.html"
+          },
+          {
+            "title": "Nutrition and Diet",
+            "path": "General science/Nutrition and Diet.html"
+          },
+          {
+            "title": "Our Skeletal System and the Skin",
+            "path": "General science/Our Skeletal System and the Skin.html"
+          },
+          {
+            "title": "Substances in Daily Use",
+            "path": "General science/Substances in Daily Use.html"
+          },
+          {
+            "title": "Substances in the Surroundings–Their States and Propertie",
+            "path": "General science/Substances in the Surroundings–Their States and Propertie.html"
+          },
+          {
+            "title": "The Living World",
+            "path": "General science/The Living World.html"
+          },
+          {
+            "title": "The Universe",
+            "path": "General science/The Universe.html"
+          }
+        ]
+      },
+      {
+        "name": "Geography",
+        "lessons": [
+          {
+            "title": ". Rocks and Rock Types",
+            "path": "Geography/. Rocks and Rock Types .html"
+          },
+          {
+            "title": "Comparing a Globe and a Map; Field Visits",
+            "path": "Geography/Comparing a Globe and a Map; Field Visits .html"
+          },
+          {
+            "title": "Energy Resources",
+            "path": "Geography/Energy Resources .html"
+          },
+          {
+            "title": "Importance of Oceans",
+            "path": "Geography/Importance of Oceans.html"
+          },
+          {
+            "title": "Natural Resources",
+            "path": "Geography/Natural Resources .html"
+          },
+          {
+            "title": "Temperature",
+            "path": "Geography/Temperature.html"
+          },
+          {
+            "title": "The Earth and the Graticule",
+            "path": "Geography/The Earth and the Graticule.html"
+          },
+          {
+            "title": "Weather and Climate Physic",
+            "path": "Geography/Weather and Climate Physic.html"
+          }
+        ]
+      },
+      {
+        "name": "history",
+        "lessons": [
+          {
+            "title": ". Ancient India and the World",
+            "path": "history/. Ancient India and the World .html"
+          },
+          {
+            "title": "Ancient Kingdoms of the South",
+            "path": "history/Ancient Kingdoms of the South .html"
+          },
+          {
+            "title": "India during the Maurya Period",
+            "path": "history/India during the Maurya Period.html"
+          },
+          {
+            "title": "Janapadas and Mahajanapadas",
+            "path": "history/Janapadas and Mahajanapadas.html"
+          },
+          {
+            "title": "Religious Trends in Ancient India",
+            "path": "history/Religious Trends in Ancient India.html"
+          },
+          {
+            "title": "Sources of History",
+            "path": "history/Sources of History .html"
+          },
+          {
+            "title": "States after the Maurya Empire",
+            "path": "history/States after the Maurya Empire.html"
+          },
+          {
+            "title": "The Harappan Civilization",
+            "path": "history/The Harappan Civilization.html"
+          },
+          {
+            "title": "The Indian Subcontinent and History",
+            "path": "history/The Indian Subcontinent and History .html"
+          },
+          {
+            "title": "The Vedic Civilization",
+            "path": "history/The Vedic Civilization.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "price": 499,
+    "description": "Advanced basics",
+    "title": "7th Standard",
+    "path": "7th standard",
+    "subjects": [
+      {
+        "name": "Civics",
+        "lessons": [
+          {
+            "title": "Directive Principles of State Policy and Fundamental Duties",
+            "path": "Civics/Directive Principles of State Policy and Fundamental Duties.html"
+          },
+          {
+            "title": "Features of the Constitution",
+            "path": "Civics/Features of the Constitution.html"
+          },
+          {
+            "title": "Fundamental Rights – Part I",
+            "path": "Civics/Fundamental Rights – Part I.html"
+          },
+          {
+            "title": "Fundamental Rights – Part II",
+            "path": "Civics/Fundamental Rights – Part II.html"
+          },
+          {
+            "title": "Introduction to our Constitution",
+            "path": "Civics/Introduction to our Constitution.html"
+          },
+          {
+            "title": "Preamble to the Constitution",
+            "path": "Civics/Preamble to the Constitution.html"
+          }
+        ]
+      },
+      {
+        "name": "Genaral science",
+        "lessons": [
+          {
+            "title": ". Sound Production of Sound",
+            "path": "Genaral science/. Sound  Production of Sound .html"
+          },
+          {
+            "title": "Cell Structure and Micro organisms",
+            "path": "Genaral science/Cell Structure and Micro-organisms.html"
+          },
+          {
+            "title": "Changes – Physical and Chemical",
+            "path": "Genaral science/Changes – Physical and Chemical.html"
+          },
+          {
+            "title": "Disaster Management",
+            "path": "Genaral science/Disaster Management.html"
+          },
+          {
+            "title": "Effects of Light",
+            "path": "Genaral science/Effects of Light.html"
+          },
+          {
+            "title": "Elements, Compounds and Mixtures",
+            "path": "Genaral science/Elements, Compounds and Mixtures.html"
+          },
+          {
+            "title": "Food Safety",
+            "path": "Genaral science/Food Safety .html"
+          },
+          {
+            "title": "he Muscular System and Digestive System in Human Being",
+            "path": "Genaral science/he Muscular System and Digestive System in Human Being.html"
+          },
+          {
+            "title": "Heat",
+            "path": "Genaral science/Heat.html"
+          },
+          {
+            "title": "Materials we Use",
+            "path": "Genaral science/Materials we Use.html"
+          },
+          {
+            "title": "Measurement of Physical Quantities",
+            "path": "Genaral science/Measurement of Physical Quantities.html"
+          },
+          {
+            "title": "Motion, Force and Work",
+            "path": "Genaral science/Motion, Force and Work.html"
+          },
+          {
+            "title": "n the World of Stars",
+            "path": "Genaral science/n the World of Stars.html"
+          },
+          {
+            "title": "Natural Resources",
+            "path": "Genaral science/Natural Resources.html"
+          },
+          {
+            "title": "Nutrition in Living Organisms",
+            "path": "Genaral science/Nutrition in Living Organisms.html"
+          },
+          {
+            "title": "Plants Structure and Function",
+            "path": "Genaral science/Plants Structure and Function.html"
+          },
+          {
+            "title": "Properties of a Magnetic Field",
+            "path": "Genaral science/Properties of a Magnetic Field.html"
+          },
+          {
+            "title": "Properties of Natural Resources",
+            "path": "Genaral science/Properties of Natural Resources.html"
+          },
+          {
+            "title": "Static Electricity",
+            "path": "Genaral science/Static Electricity.html"
+          },
+          {
+            "title": "The Living World Adaptations and Classification",
+            "path": "Genaral science/The Living World  Adaptations and Classification .html"
+          }
+        ]
+      },
+      {
+        "name": "Geography",
+        "lessons": [
+          {
+            "title": ". Human Settlement",
+            "path": "Geography/. Human Settlement.html"
+          },
+          {
+            "title": "2. The Sun, the Moon and the Earth",
+            "path": "Geography/2. The Sun, the Moon and the Earth.html"
+          },
+          {
+            "title": "Agriculture",
+            "path": "Geography/Agriculture.html"
+          },
+          {
+            "title": "Air Pressure",
+            "path": "Geography/Air Pressure.html"
+          },
+          {
+            "title": "Contour Maps and Landforms",
+            "path": "Geography/Contour Maps and Landforms.html"
+          },
+          {
+            "title": "How Seasons Occur Part",
+            "path": "Geography/How Seasons Occur  Part .html"
+          },
+          {
+            "title": "Natural Regions",
+            "path": "Geography/Natural Regions.html"
+          },
+          {
+            "title": "ow Seasons Occur Part 1",
+            "path": "Geography/ow Seasons Occur - Part 1.html"
+          },
+          {
+            "title": "Soils",
+            "path": "Geography/Soils.html"
+          },
+          {
+            "title": "Tides",
+            "path": "Geography/Tides.html"
+          },
+          {
+            "title": "Winds",
+            "path": "Geography/Winds.html"
+          }
+        ]
+      },
+      {
+        "name": "history",
+        "lessons": [
+          {
+            "title": "3. Religious Synthesis",
+            "path": "history/3. Religious Synthesis.html"
+          },
+          {
+            "title": "9. The Maratha War of Independence",
+            "path": "history/9. The Maratha War of Independence.html"
+          },
+          {
+            "title": "An Ideal Ruler",
+            "path": "history/An Ideal Ruler.html"
+          },
+          {
+            "title": "Conflict with the Mughals",
+            "path": "history/Conflict with the Mughals.html"
+          },
+          {
+            "title": "India before the Times of Shivaji Maharaj",
+            "path": "history/India before the Times of Shivaji Maharaj.html"
+          },
+          {
+            "title": "Life of the People in Maharashtra",
+            "path": "history/Life of the People in Maharashtra.html"
+          },
+          {
+            "title": "Maharashtra before the Times of Shivaji Maharaj",
+            "path": "history/Maharashtra before the Times of Shivaji Maharaj.html"
+          },
+          {
+            "title": "Marathas The Protectors of the Nation",
+            "path": "history/Marathas - The Protectors of the Nation.html"
+          },
+          {
+            "title": "Progression of the Empire",
+            "path": "history/Progression of the Empire .html"
+          },
+          {
+            "title": "Progression of the Empire",
+            "path": "history/Progression of the Empire.html"
+          },
+          {
+            "title": "Sources of History",
+            "path": "history/Sources of History.html"
+          },
+          {
+            "title": "The Administration of the Swaraj",
+            "path": "history/The Administration of the Swaraj .html"
+          },
+          {
+            "title": "The Foundation of the Swaraj",
+            "path": "history/The Foundation of the Swaraj.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "price": 599,
+    "description": "Fundamental logic",
+    "title": "8th Standard",
+    "path": "8th standard",
+    "subjects": [
+      {
+        "name": "civics",
+        "lessons": [
+          {
+            "title": "Bureaucracy",
+            "path": "civics/Bureaucracy.html"
+          },
+          {
+            "title": "Introduction to the Parliamentary System",
+            "path": "civics/Introduction to the Parliamentary System.html"
+          },
+          {
+            "title": "The Indian Judicial System",
+            "path": "civics/The Indian Judicial System.html"
+          },
+          {
+            "title": "The Indian Parliament",
+            "path": "civics/The Indian Parliament.html"
+          },
+          {
+            "title": "The State Government",
+            "path": "civics/The State Government.html"
+          },
+          {
+            "title": "The Union Executive",
+            "path": "civics/The Union Executive.html"
+          }
+        ]
+      },
+      {
+        "name": "General science",
+        "lessons": [
+          {
+            "title": "Cell and Cell Organelles",
+            "path": "General science/Cell and Cell Organelles.html"
+          },
+          {
+            "title": "Chemical Change and Chemical Bond",
+            "path": "General science/Chemical Change and Chemical Bond.html"
+          },
+          {
+            "title": "Composition of Matter",
+            "path": "General science/Composition of Matter.html"
+          },
+          {
+            "title": "Current Electricity and Magnetism",
+            "path": "General science/Current Electricity and Magnetism.html"
+          },
+          {
+            "title": "Disaster Management",
+            "path": "General science/Disaster Management.html"
+          },
+          {
+            "title": "Ecosystems",
+            "path": "General science/Ecosystems.html"
+          },
+          {
+            "title": "Force and Pressure",
+            "path": "General science/Force and Pressure.html"
+          },
+          {
+            "title": "Health and Diseases",
+            "path": "General science/Health and Diseases.html"
+          },
+          {
+            "title": "Human Body and Organ System",
+            "path": "General science/Human Body and Organ System.html"
+          },
+          {
+            "title": "Inside the Atom",
+            "path": "General science/Inside the Atom.html"
+          },
+          {
+            "title": "Introduction to Acid and Base",
+            "path": "General science/Introduction to Acid and Base.html"
+          },
+          {
+            "title": "Life Cycle of Stars",
+            "path": "General science/Life Cycle of Stars.html"
+          },
+          {
+            "title": "Living World and Classification of Microbes",
+            "path": "General science/Living World and Classification of Microbes.html"
+          },
+          {
+            "title": "Man made Materials",
+            "path": "General science/Man made Materials.html"
+          },
+          {
+            "title": "Measurement and Effects of Heat",
+            "path": "General science/Measurement and Effects of Heat.html"
+          },
+          {
+            "title": "Metals and Nonmetals",
+            "path": "General science/Metals and Nonmetals.html"
+          },
+          {
+            "title": "Pollution",
+            "path": "General science/Pollution.html"
+          },
+          {
+            "title": "Reflection of Light",
+            "path": "General science/Reflection of Light.html"
+          },
+          {
+            "title": "Sound",
+            "path": "General science/Sound.html"
+          }
+        ]
+      },
+      {
+        "name": "Geography",
+        "lessons": [
+          {
+            "title": "Activity Page",
+            "path": "Geography/Activity Page.html"
+          },
+          {
+            "title": "Field Visit",
+            "path": "Geography/Field Visit.html"
+          },
+          {
+            "title": "Glossary",
+            "path": "Geography/Glossary.html"
+          },
+          {
+            "title": "Humidity and Clouds",
+            "path": "Geography/Humidity and Clouds.html"
+          },
+          {
+            "title": "Industries",
+            "path": "Geography/Industries.html"
+          },
+          {
+            "title": "Interior of the Earth",
+            "path": "Geography/Interior of the Earth.html"
+          },
+          {
+            "title": "Land Use",
+            "path": "Geography/Land Use.html"
+          },
+          {
+            "title": "Local Time and Standard Time",
+            "path": "Geography/Local Time and Standard Time.html"
+          },
+          {
+            "title": "Map Scale",
+            "path": "Geography/Map Scale.html"
+          },
+          {
+            "title": "Ocean Currents",
+            "path": "Geography/Ocean Currents.html"
+          },
+          {
+            "title": "Population",
+            "path": "Geography/Population.html"
+          },
+          {
+            "title": "Structure of Ocean Floor",
+            "path": "Geography/Structure of Ocean Floor.html"
+          }
+        ]
+      },
+      {
+        "name": "history",
+        "lessons": [
+          {
+            "title": "Armed Revolutionary Movement",
+            "path": "history/Armed Revolutionary Movement.html"
+          },
+          {
+            "title": "Beginning of Freedom Movement",
+            "path": "history/Beginning of Freedom Movement.html"
+          },
+          {
+            "title": "Civil Disobedience Movement",
+            "path": "history/Civil Disobedience Movement.html"
+          },
+          {
+            "title": "Effects of British rule",
+            "path": "history/Effects of British rule.html"
+          },
+          {
+            "title": "Europe and India",
+            "path": "history/Europe and India.html"
+          },
+          {
+            "title": "Formation of State of Maharashtra",
+            "path": "history/Formation of State of Maharashtra.html"
+          },
+          {
+            "title": "Fulfillment of Struggle for Independence",
+            "path": "history/Fulfillment of Struggle for Independence.html"
+          },
+          {
+            "title": "India gains Independence",
+            "path": "history/India gains Independence.html"
+          },
+          {
+            "title": "Last Phase of Struggle for Independence",
+            "path": "history/Last Phase of Struggle for Independence.html"
+          },
+          {
+            "title": "Non co operation Movement",
+            "path": "history/Non-co-operation Movement.html"
+          },
+          {
+            "title": "Social and Religious Reforms",
+            "path": "history/Social and Religious Reforms.html"
+          },
+          {
+            "title": "Sources of History",
+            "path": "history/Sources of History.html"
+          },
+          {
+            "title": "Struggle for Equality",
+            "path": "history/Struggle for Equality.html"
+          },
+          {
+            "title": "The Freedom Struggle of 1857",
+            "path": "history/The Freedom Struggle of 1857.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "price": 799,
+    "description": "Pre-secondary school",
+    "title": "9th Standard",
+    "path": "9th standard",
+    "subjects": [
+      {
+        "name": "Science and technology",
+        "lessons": [
+          {
+            "title": "Acids, Bases and Salts",
+            "path": "Science and technology/Acids, Bases and Salts.html"
+          },
+          {
+            "title": "Carbon An important element",
+            "path": "Science and technology/Carbon An important element.html"
+          },
+          {
+            "title": "Classification of Plants",
+            "path": "Science and technology/Classification of Plants.html"
+          },
+          {
+            "title": "Current Electricity",
+            "path": "Science and technology/Current Electricity.html"
+          },
+          {
+            "title": "Energy Flow in an Ecosystem",
+            "path": "Science and technology/Energy Flow in an Ecosystem.html"
+          },
+          {
+            "title": "Environmental Management",
+            "path": "Science and technology/Environmental Management.html"
+          },
+          {
+            "title": "Heredity and Variation",
+            "path": "Science and technology/Heredity and Variation.html"
+          },
+          {
+            "title": "Information Communication Technology (ICT)",
+            "path": "Science and technology/Information Communication Technology (ICT).html"
+          },
+          {
+            "title": "Introduction to Biotechnology",
+            "path": "Science and technology/Introduction to Biotechnology.html"
+          },
+          {
+            "title": "Laws of Motion",
+            "path": "Science and technology/Laws of Motion.html"
+          },
+          {
+            "title": "Life Processes in Living Organisms",
+            "path": "Science and technology/Life Processes in Living Organisms.html"
+          },
+          {
+            "title": "Measurement of Matter",
+            "path": "Science and technology/Measurement of Matter.html"
+          },
+          {
+            "title": "Observing Space Telescopes",
+            "path": "Science and technology/Observing Space Telescopes.html"
+          },
+          {
+            "title": "Reflection of Light",
+            "path": "Science and technology/Reflection of Light.html"
+          },
+          {
+            "title": "Study of Sound",
+            "path": "Science and technology/Study of Sound.html"
+          },
+          {
+            "title": "Substances in Common Use",
+            "path": "Science and technology/Substances in Common Use.html"
+          },
+          {
+            "title": "Useful and Harmful Microbes",
+            "path": "Science and technology/Useful and Harmful Microbes.html"
+          },
+          {
+            "title": "Work and Energy",
+            "path": "Science and technology/Work and Energy.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "price": 999,
+    "description": "Secondary board",
+    "title": "10th Standard",
+    "path": "10th standard",
+    "subjects": [
+      {
+        "name": "science and technology part i",
+        "lessons": [
+          {
+            "title": "Carbon compounds",
+            "path": "science and technology part -i/Carbon compounds.html"
+          },
+          {
+            "title": "Chemical reactions and equations",
+            "path": "science and technology part -i/Chemical reactions and equations.html"
+          },
+          {
+            "title": "Effects of electric current",
+            "path": "science and technology part -i/Effects of electric current.html"
+          },
+          {
+            "title": "Gravitation",
+            "path": "science and technology part -i/Gravitation.html"
+          },
+          {
+            "title": "Heat",
+            "path": "science and technology part -i/Heat.html"
+          },
+          {
+            "title": "Lenses",
+            "path": "science and technology part -i/Lenses.html"
+          },
+          {
+            "title": "Metallurgy",
+            "path": "science and technology part -i/Metallurgy.html"
+          },
+          {
+            "title": "Periodic Classification of Element",
+            "path": "science and technology part -i/Periodic Classification of Element.html"
+          },
+          {
+            "title": "Refraction of light",
+            "path": "science and technology part -i/Refraction of light.html"
+          },
+          {
+            "title": "Space Missions",
+            "path": "science and technology part -i/Space Missions.html"
+          }
+        ]
+      },
+      {
+        "name": "science and technology part 2",
+        "lessons": [
+          {
+            "title": "Animal Classification",
+            "path": "science and technology part-2/Animal Classification.html"
+          },
+          {
+            "title": "Cell Biology and Biotechnology",
+            "path": "science and technology part-2/Cell Biology and Biotechnology.html"
+          },
+          {
+            "title": "Disaster Management",
+            "path": "science and technology part-2/Disaster Management.html"
+          },
+          {
+            "title": "Environmental management",
+            "path": "science and technology part-2/Environmental management.html"
+          },
+          {
+            "title": "Heredity and Evolution",
+            "path": "science and technology part-2/Heredity and Evolution.html"
+          },
+          {
+            "title": "Introduction to Microbiology",
+            "path": "science and technology part-2/Introduction to Microbiology.html"
+          },
+          {
+            "title": "Life Processes in Living Organisms Part 2",
+            "path": "science and technology part-2/Life Processes in Living Organisms Part - 2.html"
+          },
+          {
+            "title": "Life Processes in Living Organisms Part 1",
+            "path": "science and technology part-2/Life Processes in Living Organisms Part -1.html"
+          },
+          {
+            "title": "Social health",
+            "path": "science and technology part-2/Social health.html"
+          },
+          {
+            "title": "Towards Green Energy",
+            "path": "science and technology part-2/Towards Green Energy.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 11,
+    "price": 1199,
+    "description": "Higher secondary I",
+    "title": "11th Standard",
+    "path": "11th standard",
+    "subjects": [
+      {
+        "name": "phyiscs",
+        "lessons": [
+          {
+            "title": "Circular motion forces",
+            "path": "phyiscs/Circular_motion_forces.html"
+          },
+          {
+            "title": "Doppler effect",
+            "path": "phyiscs/Doppler_effect.html"
+          },
+          {
+            "title": "Echo",
+            "path": "phyiscs/Echo.html"
+          },
+          {
+            "title": "Force and inertia",
+            "path": "phyiscs/Force_and_inertia.html"
+          },
+          {
+            "title": "Free body diagrams",
+            "path": "phyiscs/Free_body_diagrams.html"
+          },
+          {
+            "title": "Friction",
+            "path": "phyiscs/Friction.html"
+          },
+          {
+            "title": "Longitudinal waves",
+            "path": "phyiscs/Longitudinal_waves.html"
+          },
+          {
+            "title": "Newtons laws",
+            "path": "phyiscs/Newtons_laws.html"
+          },
+          {
+            "title": "Position displacement velocity",
+            "path": "phyiscs/Position_displacement_velocity.html"
+          },
+          {
+            "title": "Projectile motion",
+            "path": "phyiscs/Projectile_motion.html"
+          },
+          {
+            "title": "Reflection of sound",
+            "path": "phyiscs/Reflection_of_sound.html"
+          },
+          {
+            "title": "Relative velocity",
+            "path": "phyiscs/Relative_velocity.html"
+          },
+          {
+            "title": "Speed of sound",
+            "path": "phyiscs/Speed_of_sound.html"
+          },
+          {
+            "title": "Uniform circular motion",
+            "path": "phyiscs/Uniform_circular_motion.html"
+          },
+          {
+            "title": "Universal law of gravitation",
+            "path": "phyiscs/Universal_law_of_gravitation.html"
+          },
+          {
+            "title": "Wave motion basics",
+            "path": "phyiscs/Wave_motion_basics.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "price": 1499,
+    "description": "Higher secondary II",
+    "title": "12th Standard",
+    "path": "12th standard",
+    "subjects": [
+      {
+        "name": "Topics",
+        "lessons": [
+          {
+            "title": "Newtonslaw",
+            "path": "Newtonslaw.html"
+          },
+          {
+            "title": "oscillation",
+            "path": "oscillation.html"
+          },
+          {
+            "title": "Rainbow formation",
+            "path": "Rainbow formation.html"
+          },
+          {
+            "title": "waves",
+            "path": "waves.html"
+          }
+        ]
+      },
+      {
+        "name": "Physics",
+        "lessons": [
+          {
+            "title": "Capacitance",
+            "path": "Physics/Capacitance.html"
+          },
+          {
+            "title": "Communication systems basics",
+            "path": "Physics/Communication_systems_basics.html"
+          },
+          {
+            "title": "Conductors insulators semiconductors",
+            "path": "Physics/Conductors_insulators_semiconductors.html"
+          },
+          {
+            "title": "Coulombs law",
+            "path": "Physics/Coulombs_law.html"
+          },
+          {
+            "title": "Electric charge",
+            "path": "Physics/Electric_charge.html"
+          },
+          {
+            "title": "Electric current",
+            "path": "Physics/Electric_current.html"
+          },
+          {
+            "title": "Electric field and field lines",
+            "path": "Physics/Electric_field_and_field_lines.html"
+          },
+          {
+            "title": "Electric potential",
+            "path": "Physics/Electric_potential.html"
+          },
+          {
+            "title": "Electromagnetic spectrum",
+            "path": "Physics/Electromagnetic_spectrum.html"
+          },
+          {
+            "title": "Image formation",
+            "path": "Physics/Image_formation.html"
+          },
+          {
+            "title": "Lenses convex concave",
+            "path": "Physics/Lenses_convex_concave.html"
+          },
+          {
+            "title": "Modulation AM FM basics",
+            "path": "Physics/Modulation_AM_FM_basics.html"
+          },
+          {
+            "title": "Ohms law",
+            "path": "Physics/Ohms_law.html"
+          },
+          {
+            "title": "Optical instruments",
+            "path": "Physics/Optical_instruments.html"
+          },
+          {
+            "title": "Properties of EM waves",
+            "path": "Physics/Properties_of_EM_waves.html"
+          },
+          {
+            "title": "Reflection mirrors",
+            "path": "Physics/Reflection_mirrors.html"
+          },
+          {
+            "title": "Refraction Snells law",
+            "path": "Physics/Refraction_Snells_law.html"
+          },
+          {
+            "title": "Resistance and resistivity",
+            "path": "Physics/Resistance_and_resistivity.html"
+          },
+          {
+            "title": "Series and parallel circuits",
+            "path": "Physics/Series_and_parallel_circuits.html"
+          },
+          {
+            "title": "Total internal reflection",
+            "path": "Physics/Total_internal_reflection.html"
+          },
+          {
+            "title": "Wave propagation",
+            "path": "Physics/Wave_propagation.html"
+          }
+        ]
+      }
+    ]
+  }
+]
