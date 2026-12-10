@@ -41,6 +41,10 @@ Vite runs at `http://localhost:5173` and proxies `/api` requests to the Express 
 
 The session table is created automatically. New account passwords are stored as bcrypt hashes. Existing plaintext passwords are upgraded to bcrypt after a successful login.
 
+## Deploy the frontend to Netlify
+
+`netlify.toml` configures Netlify to run `npm run build` and publish `dist/`. The `public/_redirects` rule supports React routes such as `/courses` and `/lesson` on refresh. Netlify hosts the static frontend only; deploy the Express API and MySQL database separately before expecting login, purchases, or AI requests to work in production.
+
 ## Verify and build
 
 ```powershell
